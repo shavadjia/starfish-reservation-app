@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-22T23:11:19.443Z",
-  "upstreamSyncedAt": "2026-12-22T23:11:19.176Z",
+  "updatedAt": "2026-12-23T03:21:37.147Z",
+  "upstreamSyncedAt": "2026-12-23T03:21:36.743Z",
   "configuredFeeds": 1,
   "expectedCalendars": 24,
   "calendarHealth": {
     "status": "healthy",
-    "checkedAt": "2026-12-22T23:11:19.176Z",
+    "checkedAt": "2026-12-23T03:21:36.743Z",
     "refreshSeconds": 60,
     "totalCalendars": 24,
     "connectedCalendars": 24,
@@ -373,6 +373,12 @@
       "source": "booking"
     },
     {
+      "apartmentId": 10,
+      "checkIn": "2027-12-23",
+      "checkOut": "2027-12-24",
+      "source": "airbnb"
+    },
+    {
       "apartmentId": 11,
       "checkIn": "2026-12-23",
       "checkOut": "2026-12-24",
@@ -395,6 +401,12 @@
       "checkIn": "2027-08-11",
       "checkOut": "2027-08-18",
       "source": "booking"
+    },
+    {
+      "apartmentId": 11,
+      "checkIn": "2027-12-23",
+      "checkOut": "2027-12-24",
+      "source": "airbnb"
     },
     {
       "apartmentId": 12,
