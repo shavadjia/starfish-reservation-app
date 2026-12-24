@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-24T10:00:07.087Z",
-  "upstreamSyncedAt": "2026-12-24T10:00:06.725Z",
+  "updatedAt": "2026-12-24T17:11:46.335Z",
+  "upstreamSyncedAt": "2026-12-24T17:11:46.061Z",
   "configuredFeeds": 1,
   "expectedCalendars": 24,
   "calendarHealth": {
     "status": "healthy",
-    "checkedAt": "2026-12-24T10:00:06.725Z",
+    "checkedAt": "2026-12-24T17:11:46.061Z",
     "refreshSeconds": 60,
     "totalCalendars": 24,
     "connectedCalendars": 24,
@@ -17,6 +17,13 @@
         "platform": "booking",
         "code": "same-platform-overlap",
         "overlapCount": 2,
+        "note": "Possible imported block or duplicate event."
+      },
+      {
+        "apartmentId": 2,
+        "platform": "booking",
+        "code": "same-platform-overlap",
+        "overlapCount": 1,
         "note": "Possible imported block or duplicate event."
       },
       {
@@ -124,6 +131,12 @@
       "apartmentId": 2,
       "checkIn": "2027-08-16",
       "checkOut": "2027-08-20",
+      "source": "booking"
+    },
+    {
+      "apartmentId": 2,
+      "checkIn": "2027-08-20",
+      "checkOut": "2027-08-27",
       "source": "booking"
     },
     {
@@ -268,6 +281,12 @@
       "apartmentId": 7,
       "checkIn": "2027-07-15",
       "checkOut": "2027-07-31",
+      "source": "booking"
+    },
+    {
+      "apartmentId": 7,
+      "checkIn": "2027-08-20",
+      "checkOut": "2027-08-27",
       "source": "booking"
     },
     {
