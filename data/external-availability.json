@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-27T21:04:38.505Z",
-  "upstreamSyncedAt": "2026-12-27T21:04:38.136Z",
+  "updatedAt": "2026-12-28T01:12:24.368Z",
+  "upstreamSyncedAt": "2026-12-28T01:12:23.900Z",
   "configuredFeeds": 1,
   "expectedCalendars": 24,
   "calendarHealth": {
     "status": "healthy",
-    "checkedAt": "2026-12-27T21:04:38.136Z",
+    "checkedAt": "2026-12-28T01:12:23.900Z",
     "refreshSeconds": 60,
     "totalCalendars": 24,
     "connectedCalendars": 24,
@@ -39,8 +39,8 @@
   "blocks": [
     {
       "apartmentId": 1,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -279,8 +279,8 @@
     },
     {
       "apartmentId": 7,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -303,8 +303,8 @@
     },
     {
       "apartmentId": 8,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -357,8 +357,8 @@
     },
     {
       "apartmentId": 9,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -387,8 +387,8 @@
     },
     {
       "apartmentId": 10,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -405,14 +405,14 @@
     },
     {
       "apartmentId": 10,
-      "checkIn": "2027-12-27",
-      "checkOut": "2027-12-28",
+      "checkIn": "2027-12-28",
+      "checkOut": "2027-12-29",
       "source": "airbnb"
     },
     {
       "apartmentId": 11,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     },
     {
@@ -447,14 +447,14 @@
     },
     {
       "apartmentId": 11,
-      "checkIn": "2027-12-27",
-      "checkOut": "2027-12-28",
+      "checkIn": "2027-12-28",
+      "checkOut": "2027-12-29",
       "source": "airbnb"
     },
     {
       "apartmentId": 12,
-      "checkIn": "2026-12-27",
-      "checkOut": "2026-12-28",
+      "checkIn": "2026-12-28",
+      "checkOut": "2026-12-29",
       "source": "airbnb"
     }
   ]
