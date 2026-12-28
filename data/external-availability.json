@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-28T01:12:24.368Z",
-  "upstreamSyncedAt": "2026-12-28T01:12:23.900Z",
+  "updatedAt": "2026-12-28T08:17:54.760Z",
+  "upstreamSyncedAt": "2026-12-28T08:17:54.482Z",
   "configuredFeeds": 1,
   "expectedCalendars": 24,
   "calendarHealth": {
     "status": "healthy",
-    "checkedAt": "2026-12-28T01:12:23.900Z",
+    "checkedAt": "2026-12-28T08:17:54.482Z",
     "refreshSeconds": 60,
     "totalCalendars": 24,
     "connectedCalendars": 24,
