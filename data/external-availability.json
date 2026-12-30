@@ -1,12 +1,12 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-30T11:40:56.625Z",
-  "upstreamSyncedAt": "2026-12-30T11:40:56.048Z",
+  "updatedAt": "2026-12-30T18:44:30.721Z",
+  "upstreamSyncedAt": "2026-12-30T18:44:28.672Z",
   "configuredFeeds": 1,
   "expectedCalendars": 24,
   "calendarHealth": {
     "status": "healthy",
-    "checkedAt": "2026-12-30T11:40:56.048Z",
+    "checkedAt": "2026-12-30T18:44:28.672Z",
     "refreshSeconds": 60,
     "totalCalendars": 24,
     "connectedCalendars": 24,
@@ -119,6 +119,12 @@
       "apartmentId": 2,
       "checkIn": "2027-07-12",
       "checkOut": "2027-07-15",
+      "source": "booking"
+    },
+    {
+      "apartmentId": 2,
+      "checkIn": "2027-07-15",
+      "checkOut": "2027-07-18",
       "source": "booking"
     },
     {
